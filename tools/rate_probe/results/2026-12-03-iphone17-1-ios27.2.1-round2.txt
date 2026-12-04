@@ -1,0 +1,188 @@
+RP device=iPhone17,1 iOS=27.2.1 route=Speaker outputLatency=15ms ioBuffer=21ms defaultPitch=TimeDomain display=120Hz
+RP trial base round 1: hls h264 layer pip=true output=true nowPlaying=true muted=false bf pitch=default random waits=true 1<>2 busy=0ms io=default
+RPS base #1 1>2 gop+4.22 io=21.3 tbStop=63@9 lost=77 freeze=63@10 settle=73 skip=0 gap=108 back=17 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 73ms tb rate=2 | 73ms tb jumped to 14.281
+RPS base #2 2>1 gop+3.05 io=21.3 tbStop=53@10 lost=6 freeze=50@11 settle=63 skip=33 gap=50 back=0 ctrl=0/19 call=0.8 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 10ms tb rate=0 | 63ms tb rate=1 | 64ms tb jumped to 18.178
+RPS base #3 1>2 gop+2.40 io=21.3 tbStop=57@9 lost=74 freeze=57@10 settle=68 skip=0 gap=92 back=21 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 66ms tb rate=2 | 67ms tb jumped to 22.450
+RPS base #4 2>1 gop+3.62 io=21.3 tbStop=62@15 lost=-11 freeze=61@15 settle=78 skip=55 gap=67 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 15ms tb rate=0 | 78ms tb rate=1 | 78ms tb jumped to 33.776
+RPS base #5 1>2 gop+1.29 io=21.3 tbStop=54@9 lost=74 freeze=55@9 settle=63 skip=0 gap=100 back=30 ctrl=0/33 call=0.6 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 0ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 63ms tb rate=2 | 63ms tb jumped to 36.335
+RPS base #6 2>1 gop+2.34 io=21.3 tbStop=69@8 lost=10 freeze=67@8 settle=78 skip=47 gap=83 back=0 ctrl=0/17 call=0.6 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 0ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 8ms tb rate=0 | 78ms tb rate=1 | 78ms tb jumped to 42.478
+RPS base #7 1>2 gop+2.07 io=21.3 tbStop=71@10 lost=81 freeze=71@10 settle=81 skip=0 gap=92 back=10 ctrl=0/33 call=0.8 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 10ms tb rate=0 | 80ms tb rate=2 | 81ms tb jumped to 47.133
+RPS base #8 2>1 gop+4.67 io=21.3 tbStop=69@9 lost=11 freeze=67@11 settle=80 skip=47 gap=83 back=0 ctrl=0/17 call=1.0 dropped=0 tb=2>0>1
+RPE 1ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 78ms tb rate=1 | 79ms tb jumped to 54.809
+RPS base #9 1>2 gop+2.51 io=21.3 tbStop=72@7 lost=80 freeze=71@7 settle=79 skip=0 gap=100 back=9 ctrl=0/33 call=0.5 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 0ms tcs=playing | 0ms reason=nil | 0ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 7ms tb rate=0 | 79ms tb rate=2 | 79ms tb jumped to 62.578
+RPS base #10 2>1 gop+2.12 io=21.3 tbStop=65@19 lost=-17 freeze=63@20 settle=85 skip=61 gap=83 back=0 ctrl=0/17 call=0.5 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 0ms tcs=playing | 0ms reason=nil | 0ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 19ms tb rate=0 | 83ms tb rate=1 | 84ms tb jumped to 67.289
+RP trial io5 round 1: hls h264 layer pip=true output=true nowPlaying=true muted=false bf pitch=default random waits=true 1<>2 busy=0ms io=5ms
+RPS io5 #1 1>2 gop+0.37 io=5.0 tbStop=36@9 lost=33 freeze=34@10 settle=47 skip=14 gap=58 back=0 ctrl=0/42 call=0.6 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 45ms tb rate=2 | 45ms tb jumped to 10.460
+RPS io5 #2 2>1 gop+2.83 io=5.0 tbStop=43@9 lost=-22 freeze=41@10 settle=54 skip=53 gap=58 back=0 ctrl=0/25 call=0.8 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 52ms tb rate=1 | 53ms tb jumped to 17.979
+RPS io5 #3 1>2 gop+3.67 io=5.0 tbStop=39@9 lost=35 freeze=37@10 settle=49 skip=14 gap=58 back=0 ctrl=0/33 call=0.8 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 48ms tb rate=2 | 49ms tb jumped to 23.762
+RPS io5 #4 2>1 gop+2.28 io=5.0 tbStop=43@8 lost=-22 freeze=41@9 settle=52 skip=53 gap=58 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 8ms tb rate=0 | 52ms tb rate=1 | 52ms tb jumped to 27.422
+RPS io5 #5 1>2 gop+4.60 io=5.0 tbStop=37@8 lost=35 freeze=36@9 settle=47 skip=12 gap=58 back=0 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 8ms tb rate=0 | 45ms tb rate=2 | 45ms tb jumped to 34.692
+RPS io5 #6 2>1 gop+4.23 io=5.0 tbStop=40@9 lost=-21 freeze=36@11 settle=50 skip=48 gap=58 back=0 ctrl=0/25 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 49ms tb rate=1 | 49ms tb jumped to 44.374
+RPS io5 #7 1>2 gop+4.38 io=5.0 tbStop=35@10 lost=34 freeze=32@10 settle=45 skip=8 gap=58 back=0 ctrl=0/33 call=0.8 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 10ms tb rate=0 | 45ms tb rate=2 | 45ms tb jumped to 49.473
+RPS io5 #8 2>1 gop+0.63 io=5.0 tbStop=37@8 lost=-24 freeze=37@8 settle=47 skip=51 gap=42 back=0 ctrl=0/17 call=0.8 dropped=0 tb=2>0>1
+RPE 1ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 8ms tb rate=0 | 45ms tb rate=1 | 46ms tb jumped to 55.771
+RPS io5 #9 1>2 gop+0.72 io=5.0 tbStop=38@8 lost=34 freeze=37@8 settle=47 skip=14 gap=58 back=0 ctrl=0/34 call=0.4 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 0ms tcs=playing | 0ms reason=nil | 0ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 8ms tb rate=0 | 46ms tb rate=2 | 47ms tb jumped to 60.809
+RPS io5 #10 2>1 gop+4.55 io=5.0 tbStop=42@8 lost=-19 freeze=42@8 settle=52 skip=51 gap=42 back=0 ctrl=0/17 call=0.8 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 8ms tb rate=0 | 50ms tb rate=1 | 50ms tb jumped to 69.689
+RP trial io10 round 1: hls h264 layer pip=true output=true nowPlaying=true muted=false bf pitch=default random waits=true 1<>2 busy=0ms io=10ms
+RPS io10 #1 1>2 gop+2.35 io=10.0 tbStop=49@9 lost=50 freeze=46@10 settle=58 skip=3 gap=75 back=0 ctrl=0/33 call=0.8 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 58ms tb rate=2 | 59ms tb jumped to 12.430
+RPS io10 #2 2>1 gop+2.48 io=10.0 tbStop=40@10 lost=-19 freeze=37@11 settle=50 skip=44 gap=42 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 10ms tb rate=0 | 50ms tb rate=1 | 50ms tb jumped to 17.618
+RPS io10 #3 1>2 gop+2.40 io=10.0 tbStop=43@26 lost=53 freeze=41@27 settle=71 skip=6 gap=67 back=0 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 26ms tb rate=0 | 69ms tb rate=2 | 70ms tb jumped to 22.502
+RPS io10 #4 2>1 gop+3.53 io=10.0 tbStop=42@11 lost=-18 freeze=41@10 settle=54 skip=48 gap=50 back=1 ctrl=0/17 call=0.9 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 11ms tb rate=0 | 52ms tb rate=1 | 53ms tb jumped to 28.668
+RPS io10 #5 1>2 gop+4.02 io=10.0 tbStop=48@9 lost=47 freeze=46@10 settle=58 skip=8 gap=75 back=0 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 57ms tb rate=2 | 58ms tb jumped to 34.112
+RPS io10 #6 2>1 gop+3.25 io=10.0 tbStop=47@10 lost=-18 freeze=46@10 settle=58 skip=52 gap=42 back=0 ctrl=0/17 call=0.8 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 10ms tb rate=0 | 56ms tb rate=1 | 57ms tb jumped to 43.391
+RPS io10 #7 1>2 gop+3.51 io=10.0 tbStop=47@8 lost=48 freeze=46@8 settle=56 skip=3 gap=75 back=0 ctrl=0/41 call=0.6 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 0ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 8ms tb rate=0 | 56ms tb rate=2 | 56ms tb jumped to 48.591
+RPS io10 #8 2>1 gop+1.58 io=10.0 tbStop=51@10 lost=-11 freeze=48@11 settle=61 skip=48 gap=50 back=0 ctrl=0/17 call=0.8 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 10ms tb rate=0 | 60ms tb rate=1 | 61ms tb jumped to 56.720
+RPS io10 #9 1>2 gop+2.38 io=10.0 tbStop=48@9 lost=46 freeze=46@10 settle=58 skip=10 gap=75 back=0 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 57ms tb rate=2 | 58ms tb jumped to 62.467
+RPS io10 #10 2>1 gop+3.28 io=10.0 tbStop=47@9 lost=-24 freeze=44@10 settle=56 skip=58 gap=42 back=0 ctrl=0/25 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 56ms tb rate=1 | 56ms tb jumped to 68.433
+RP trial a44k round 1: hls h264-44k layer pip=true output=true nowPlaying=true muted=false bf pitch=default random waits=true 1<>2 busy=0ms io=default
+RPS a44k #1 1>2 gop+1.89 io=21.3 tbStop=72@9 lost=86 freeze=73@9 settle=82 skip=0 gap=117 back=16 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 81ms tb rate=2 | 82ms tb jumped to 11.947
+RPS a44k #2 2>1 gop+4.10 io=21.3 tbStop=64@15 lost=-13 freeze=62@16 settle=80 skip=58 gap=75 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 15ms tb rate=0 | 80ms tb rate=1 | 80ms tb jumped to 19.261
+RPS a44k #3 1>2 gop+3.77 io=21.3 tbStop=62@9 lost=80 freeze=63@8 settle=72 skip=0 gap=100 back=24 ctrl=0/33 call=0.6 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 0ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 71ms tb rate=2 | 71ms tb jumped to 23.824
+RPS a44k #4 2>1 gop+1.30 io=21.3 tbStop=113@8 lost=-6 freeze=112@9 settle=122 skip=108 gap=117 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 8ms tb rate=0 | 122ms tb rate=1 | 122ms tb jumped to 31.492
+RPS a44k #5 1>2 gop+3.44 io=21.3 tbStop=72@9 lost=84 freeze=74@9 settle=83 skip=0 gap=100 back=12 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 81ms tb rate=2 | 81ms tb jumped to 38.500
+RPS a44k #6 2>1 gop+2.95 io=21.3 tbStop=56@8 lost=0 freeze=55@8 settle=65 skip=44 gap=58 back=0 ctrl=0/17 call=0.9 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 8ms tb rate=0 | 64ms tb rate=1 | 64ms tb jumped to 43.084
+RPS a44k #7 1>2 gop+0.91 io=21.3 tbStop=62@9 lost=79 freeze=64@9 settle=73 skip=0 gap=100 back=19 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 71ms tb rate=2 | 71ms tb jumped to 45.965
+RPS a44k #8 2>1 gop+2.52 io=21.3 tbStop=71@8 lost=5 freeze=68@10 settle=80 skip=54 gap=75 back=0 ctrl=0/17 call=0.6 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 8ms tb rate=0 | 80ms tb rate=1 | 80ms tb jumped to 52.663
+RPS a44k #9 1>2 gop+1.04 io=21.3 tbStop=64@8 lost=78 freeze=67@8 settle=75 skip=0 gap=100 back=14 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 8ms tb rate=0 | 73ms tb rate=2 | 73ms tb jumped to 56.100
+RPS a44k #10 2>1 gop+0.47 io=21.3 tbStop=55@8 lost=9 freeze=55@8 settle=65 skip=36 gap=67 back=0 ctrl=0/25 call=0.8 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 8ms tb rate=0 | 63ms tb rate=1 | 64ms tb jumped to 60.593
+RP trial busy30 round 1: hls h264 layer pip=true output=true nowPlaying=true muted=false bf pitch=default random waits=true 1<>2 busy=30ms io=default
+RPS busy30 #1 1>2 gop+0.30 io=21.3 tbStop=63@9 lost=79 freeze=64@9 settle=73 skip=0 gap=67 back=20 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 71ms tb rate=2 | 72ms tb jumped to 10.350
+RPS busy30 #2 2>1 gop+4.62 io=21.3 tbStop=58@11 lost=-11 freeze=54@12 settle=69 skip=54 gap=42 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 11ms tb rate=0 | 69ms tb rate=1 | 69ms tb jumped to 14.771
+RPS busy30 #3 1>2 gop+0.65 io=21.3 tbStop=58@10 lost=76 freeze=59@10 settle=69 skip=0 gap=108 back=21 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 0ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 10ms tb rate=0 | 67ms tb rate=2 | 68ms tb jumped to 20.703
+RPS busy30 #4 2>1 gop+3.12 io=21.3 tbStop=68@9 lost=11 freeze=68@9 settle=79 skip=46 gap=50 back=0 ctrl=0/25 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 77ms tb rate=1 | 78ms tb jumped to 28.252
+RPS busy30 #5 1>2 gop+1.62 io=21.3 tbStop=58@9 lost=78 freeze=59@9 settle=68 skip=0 gap=100 back=30 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 67ms tb rate=2 | 67ms tb jumped to 31.662
+RPS busy30 #6 2>1 gop+2.29 io=21.3 tbStop=64@9 lost=-9 freeze=62@10 settle=74 skip=60 gap=42 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 73ms tb rate=1 | 73ms tb jumped to 37.444
+RPS busy30 #7 1>2 gop+3.80 io=21.3 tbStop=56@9 lost=77 freeze=54@11 settle=65 skip=0 gap=67 back=32 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 65ms tb rate=2 | 65ms tb jumped to 43.841
+RPS busy30 #8 2>1 gop+0.29 io=21.3 tbStop=58@9 lost=-7 freeze=55@11 settle=68 skip=53 gap=42 back=0 ctrl=0/17 call=0.8 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 67ms tb rate=1 | 68ms tb jumped to 50.436
+RPS busy30 #9 1>2 gop+2.45 io=21.3 tbStop=63@9 lost=77 freeze=64@9 settle=73 skip=0 gap=108 back=18 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 72ms tb rate=2 | 72ms tb jumped to 52.509
+RPS busy30 #10 2>1 gop+1.81 io=21.3 tbStop=65@9 lost=-8 freeze=64@8 settle=74 skip=61 gap=50 back=0 ctrl=0/17 call=0.8 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 73ms tb rate=1 | 74ms tb jumped to 56.965
+RP trial busy100 round 1: hls h264 layer pip=true output=true nowPlaying=true muted=false bf pitch=default random waits=true 1<>2 busy=100ms io=default
+RPS busy100 #1 1>2 gop+1.69 io=21.3 tbStop=56@9 lost=78 freeze=54@11 settle=65 skip=0 gap=125 back=35 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 65ms tb rate=2 | 65ms tb jumped to 11.730
+RPS busy100 #2 2>1 gop+3.18 io=21.3 tbStop=58@9 lost=-8 freeze=57@9 settle=68 skip=53 gap=108 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 67ms tb rate=1 | 67ms tb jumped to 18.327
+RPS busy100 #3 1>2 gop+3.18 io=21.3 tbStop=66@9 lost=80 freeze=68@9 settle=77 skip=0 gap=117 back=15 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 75ms tb rate=2 | 75ms tb jumped to 23.234
+RPS busy100 #4 2>1 gop+4.23 io=21.3 tbStop=49@10 lost=-5 freeze=48@10 settle=60 skip=41 gap=117 back=0 ctrl=0/17 call=0.8 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 10ms tb rate=0 | 59ms tb rate=1 | 59ms tb jumped to 29.366
+RPS busy100 #5 1>2 gop+0.54 io=21.3 tbStop=62@10 lost=77 freeze=61@11 settle=72 skip=0 gap=108 back=20 ctrl=0/33 call=0.8 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 10ms tb rate=0 | 72ms tb rate=2 | 72ms tb jumped to 35.598
+RPS busy100 #6 2>1 gop+3.25 io=21.3 tbStop=60@26 lost=-22 freeze=56@27 settle=85 skip=52 gap=117 back=0 ctrl=0/17 call=0.8 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 26ms tb rate=0 | 85ms tb rate=1 | 85ms tb jumped to 43.428
+RPS busy100 #7 1>2 gop+1.31 io=21.3 tbStop=51@9 lost=74 freeze=52@10 settle=62 skip=0 gap=117 back=34 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 60ms tb rate=2 | 60ms tb jumped to 46.348
+RPS busy100 #8 2>1 gop+3.81 io=21.3 tbStop=64@9 lost=-14 freeze=63@9 settle=74 skip=66 gap=108 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 73ms tb rate=1 | 73ms tb jumped to 53.968
+RPS busy100 #9 1>2 gop+0.89 io=21.3 tbStop=54@9 lost=73 freeze=57@9 settle=65 skip=0 gap=125 back=24 ctrl=0/33 call=0.8 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 63ms tb rate=2 | 63ms tb jumped to 55.934
+RPS busy100 #10 2>1 gop+1.94 io=21.3 tbStop=68@9 lost=8 freeze=68@8 settle=78 skip=49 gap=108 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 76ms tb rate=1 | 76ms tb jumped to 62.078
+RP trial noNowPlaying round 1: hls h264 layer pip=true output=true nowPlaying=false muted=false bf pitch=default random waits=true 1<>2 busy=0ms io=default
+RPS noNowPlaying #1 1>2 gop+4.00 io=21.3 tbStop=52@9 lost=74 freeze=51@11 settle=62 skip=0 gap=92 back=34 ctrl=0/33 call=0.6 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 0ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 62ms tb rate=2 | 62ms tb jumped to 9.049
+RPS noNowPlaying #2 2>1 gop+2.74 io=21.3 tbStop=52@10 lost=5 freeze=48@10 settle=61 skip=33 gap=67 back=0 ctrl=0/17 call=0.5 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 0ms tcs=playing | 0ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 10ms tb rate=0 | 61ms tb rate=1 | 62ms tb jumped to 12.865
+RPS noNowPlaying #3 1>2 gop+4.16 io=21.3 tbStop=69@9 lost=79 freeze=71@9 settle=79 skip=0 gap=92 back=8 ctrl=0/33 call=0.6 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 0ms tcs=playing | 0ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 79ms tb rate=2 | 79ms tb jumped to 19.229
+RPS noNowPlaying #4 2>1 gop+4.00 io=21.3 tbStop=64@9 lost=-14 freeze=62@10 settle=74 skip=66 gap=76 back=0 ctrl=0/17 call=0.6 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 0ms tcs=playing | 0ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 74ms tb rate=1 | 74ms tb jumped to 24.161
+RPS noNowPlaying #5 1>2 gop+3.46 io=21.3 tbStop=61@7 lost=78 freeze=61@8 settle=70 skip=0 gap=92 back=23 ctrl=0/33 call=0.4 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 0ms tcs=playing | 0ms reason=nil | 0ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 7ms tb rate=0 | 69ms tb rate=2 | 69ms tb jumped to 28.511
+RPS noNowPlaying #6 2>1 gop+0.77 io=21.3 tbStop=55@12 lost=-10 freeze=52@13 settle=67 skip=50 gap=75 back=0 ctrl=0/20 call=1.4 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 12ms tb rate=0 | 67ms tb rate=1 | 67ms tb jumped to 35.921
+RPS noNowPlaying #7 1>2 gop+2.49 io=21.3 tbStop=57@9 lost=73 freeze=56@10 settle=67 skip=1 gap=100 back=22 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 66ms tb rate=2 | 67ms tb jumped to 42.542
+RPS noNowPlaying #8 2>1 gop+2.04 io=21.3 tbStop=73@10 lost=0 freeze=71@10 settle=83 skip=60 gap=92 back=0 ctrl=0/17 call=0.6 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 0ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 10ms tb rate=0 | 82ms tb rate=1 | 83ms tb jumped to 47.194
+RPS noNowPlaying #9 1>2 gop+1.93 io=21.3 tbStop=67@9 lost=78 freeze=66@10 settle=76 skip=0 gap=100 back=12 ctrl=0/33 call=0.6 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 0ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 9ms tb rate=0 | 76ms tb rate=2 | 76ms tb jumped to 51.999
+RPS noNowPlaying #10 2>1 gop+2.53 io=21.3 tbStop=72@9 lost=3 freeze=68@11 settle=82 skip=56 gap=75 back=0 ctrl=0/17 call=0.6 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 81ms tb rate=1 | 81ms tb jumped to 57.676
+RP trial base2 round 1: hls h264 layer pip=true output=true nowPlaying=true muted=false bf pitch=default random waits=true 1<>2 busy=0ms io=default
+RPS base2 #1 1>2 gop+4.13 io=21.3 tbStop=59@10 lost=78 freeze=59@11 settle=70 skip=0 gap=92 back=26 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 10ms tb rate=0 | 70ms tb rate=2 | 70ms tb jumped to 9.178
+RPS base2 #2 2>1 gop+2.14 io=21.3 tbStop=71@9 lost=5 freeze=68@9 settle=80 skip=53 gap=83 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 80ms tb rate=1 | 81ms tb jumped to 17.283
+RPS base2 #3 1>2 gop+2.69 io=21.3 tbStop=59@10 lost=74 freeze=60@11 settle=71 skip=0 gap=92 back=16 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 10ms tb rate=0 | 69ms tb rate=2 | 69ms tb jumped to 22.752
+RPS base2 #4 2>1 gop+4.30 io=21.3 tbStop=54@10 lost=1 freeze=52@10 settle=64 skip=40 gap=58 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 10ms tb rate=0 | 63ms tb rate=1 | 64ms tb jumped to 29.427
+RPS base2 #5 1>2 gop+2.36 io=21.3 tbStop=72@10 lost=82 freeze=73@10 settle=82 skip=0 gap=100 back=9 ctrl=0/33 call=0.8 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 10ms tb rate=0 | 82ms tb rate=2 | 82ms tb jumped to 37.430
+RPS base2 #6 2>1 gop+1.40 io=21.3 tbStop=63@9 lost=-9 freeze=61@9 settle=73 skip=61 gap=67 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 9ms tb rate=0 | 72ms tb rate=1 | 72ms tb jumped to 41.548
+RPS base2 #7 1>2 gop+3.57 io=21.3 tbStop=57@10 lost=74 freeze=57@11 settle=68 skip=0 gap=92 back=22 ctrl=0/33 call=0.7 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 10ms tb rate=0 | 66ms tb rate=2 | 67ms tb jumped to 43.621
+RPS base2 #8 2>1 gop+2.23 io=21.3 tbStop=71@7 lost=3 freeze=69@8 settle=79 skip=57 gap=83 back=0 ctrl=0/17 call=0.4 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 0ms tcs=playing | 0ms reason=nil | 0ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 7ms tb rate=0 | 78ms tb rate=1 | 79ms tb jumped to 47.380
+RPS base2 #9 1>2 gop+0.95 io=21.3 tbStop=63@54 lost=102 freeze=63@54 settle=117 skip=0 gap=100 back=24 ctrl=0/42 call=0.6 dropped=0 tb=1>0>2
+RPE 0ms rate=2 | 0ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 1>2 | 54ms tb rate=0 | 116ms tb rate=2 | 117ms tb jumped to 51.047
+RPS base2 #10 2>1 gop+1.91 io=21.3 tbStop=73@10 lost=5 freeze=69@11 settle=82 skip=54 gap=75 back=0 ctrl=0/17 call=0.7 dropped=0 tb=2>0>1
+RPE 0ms rate=1 | 1ms tcs=playing | 1ms reason=nil | 1ms rateDidChange AVPlayerRateDidChangeReasonSetRateCalled | 0ms switch 2>1 | 10ms tb rate=0 | 82ms tb rate=1 | 82ms tb jumped to 57.059
+RP ===== ms, median/max; lost = wall time behind an instant switch over 1.5 s =====
+RPT trial        switch  n  stopped tbStop   freeze   lost     skip     back     frameGap left ctrlFreeze
+RPT base         1>2     5  5       63/72    63/71    77/81    0/0      17/30    100/108  0    0/0
+RPT base         2>1     5  5       65/69    63/67    6/11     47/61    0/0      83/83    0    0/0
+RPT io5          1>2     5  5       37/39    36/37    34/35    14/14    0/0      58/58    0    0/0
+RPT io5          2>1     5  5       42/43    41/42    -22/-19  51/53    0/0      58/58    0    0/0
+RPT io10         1>2     5  5       48/49    46/46    48/53    6/10     0/0      75/75    0    0/0
+RPT io10         2>1     5  5       47/51    44/48    -18/-11  48/58    0/1      42/50    0    0/0
+RPT a44k         1>2     5  5       64/72    67/74    80/86    0/0      16/24    100/117  0    0/0
+RPT a44k         2>1     5  5       64/113   62/112   0/9      54/108   0/0      75/117   0    0/0
+RPT busy30       1>2     5  5       58/63    59/64    77/79    0/0      21/32    100/108  0    0/0
+RPT busy30       2>1     5  5       64/68    62/68    -8/11    54/61    0/0      42/50    0    0/0
+RPT busy100      1>2     5  5       56/66    57/68    77/80    0/0      24/35    117/125  0    0/0
+RPT busy100      2>1     5  5       60/68    57/68    -8/8     52/66    0/0      108/117  0    0/0
+RPT noNowPlaying 1>2     5  5       61/69    61/71    78/79    0/1      22/34    92/100   0    0/0
+RPT noNowPlaying 2>1     5  5       64/73    62/71    0/5      56/66    0/0      75/92    0    0/0
+RPT base2        1>2     5  5       59/72    60/73    78/102   0/0      22/26    92/100   0    0/0
+RPT base2        2>1     5  5       71/73    68/69    3/5      54/61    0/0      75/83    0    0/0
+RP done
